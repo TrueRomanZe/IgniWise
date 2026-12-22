@@ -1,990 +1,1052 @@
 {
   "metadata": {
-    "timestamp": "2026-12-22T00:00:56.943185",
-    "fecha_actualizacion": "22/12/2026 00:00",
+    "timestamp": "2026-12-22T13:27:17.134441",
+    "fecha_actualizacion": "22/12/2026 13:27",
     "total_provincias": 48,
     "version": "1.0"
   },
   "provincias": [
     {
       "provincia": "A Coruña",
-      "timestamp": "2026-12-22T00:00:51.243693",
+      "timestamp": "2026-12-22T13:27:09.386762",
       "coordenadas": {
         "lat": 43.3623,
         "lon": -8.4115
       },
       "clima": {
-        "temperatura": 12.3,
-        "humedad": 76,
-        "viento": 27.8,
-        "descripcion": "algo de nubes",
-        "icono": "02n"
+        "temperatura": 13.2,
+        "humedad": 72,
+        "viento": 20.9,
+        "descripcion": "nubes dispersas",
+        "icono": "03d"
       },
       "indices": {
-        "fwi": 6.56,
-        "ffmc": 83.76,
-        "dmc": 6.37
+        "fwi": 5.1,
+        "ffmc": 84.37,
+        "dmc": 6.46
       },
       "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 88.2,
+        "ventana": "SEGURA",
+        "color": "#10b981",
+        "confianza": 90.4,
         "probabilidades": {
-          "SEGURA": 8.0,
-          "MARGINAL": 88.2,
-          "PELIGROSA": 3.8
+          "SEGURA": 90.4,
+          "MARGINAL": 7.7,
+          "PELIGROSA": 2.0
         }
       },
-      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
+      "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
     },
     {
       "provincia": "Álava",
-      "timestamp": "2026-12-22T00:00:51.364577",
+      "timestamp": "2026-12-22T13:27:09.555959",
       "coordenadas": {
         "lat": 42.8467,
         "lon": -2.6716
       },
       "clima": {
-        "temperatura": 8.4,
-        "humedad": 89,
-        "viento": 11.3,
-        "descripcion": "lluvia ligera",
-        "icono": "10n"
+        "temperatura": 5.5,
+        "humedad": 90,
+        "viento": 25.9,
+        "descripcion": "muy nuboso",
+        "icono": "04d"
       },
       "indices": {
-        "fwi": 2.21,
-        "ffmc": 82.92,
-        "dmc": 6.12
+        "fwi": 4.93,
+        "ffmc": 82.41,
+        "dmc": 6.07
       },
       "prediccion": {
         "ventana": "MARGINAL",
         "color": "#f59e0b",
-        "confianza": 93.7,
+        "confianza": 75.1,
         "probabilidades": {
-          "SEGURA": 1.3,
-          "MARGINAL": 93.7,
-          "PELIGROSA": 5.0
-        }
-      },
-      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
-    },
-    {
-      "provincia": "Albacete",
-      "timestamp": "2026-12-22T00:00:51.479471",
-      "coordenadas": {
-        "lat": 38.9943,
-        "lon": -1.8585
-      },
-      "clima": {
-        "temperatura": 3.8,
-        "humedad": 100,
-        "viento": 27.8,
-        "descripcion": "nubes dispersas",
-        "icono": "03n"
-      },
-      "indices": {
-        "fwi": 7.47,
-        "ffmc": 85.05,
-        "dmc": 6.0
-      },
-      "prediccion": {
-        "ventana": "PELIGROSA",
-        "color": "#ef4444",
-        "confianza": 96.7,
-        "probabilidades": {
-          "SEGURA": 0.3,
-          "MARGINAL": 2.9,
-          "PELIGROSA": 96.7
-        }
-      },
-      "recomendacion": "Condiciones desfavorables. No realizar quemas prescritas."
-    },
-    {
-      "provincia": "Alicante",
-      "timestamp": "2026-12-22T00:00:51.608144",
-      "coordenadas": {
-        "lat": 38.3452,
-        "lon": -0.481
-      },
-      "clima": {
-        "temperatura": 12.9,
-        "humedad": 62,
-        "viento": 30.1,
-        "descripcion": "nubes dispersas",
-        "icono": "03n"
-      },
-      "indices": {
-        "fwi": 8.59,
-        "ffmc": 85.05,
-        "dmc": 6.61
-      },
-      "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 89.6,
-        "probabilidades": {
-          "SEGURA": 5.4,
-          "MARGINAL": 89.6,
-          "PELIGROSA": 4.9
+          "SEGURA": 0.4,
+          "MARGINAL": 75.1,
+          "PELIGROSA": 24.6
         }
       },
       "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
     },
     {
+      "provincia": "Albacete",
+      "timestamp": "2026-12-22T13:27:09.722319",
+      "coordenadas": {
+        "lat": 38.9943,
+        "lon": -1.8585
+      },
+      "clima": {
+        "temperatura": 9.1,
+        "humedad": 71,
+        "viento": 38.9,
+        "descripcion": "muy nuboso",
+        "icono": "04d"
+      },
+      "indices": {
+        "fwi": 10.95,
+        "ffmc": 84.03,
+        "dmc": 6.33
+      },
+      "prediccion": {
+        "ventana": "MARGINAL",
+        "color": "#f59e0b",
+        "confianza": 79.5,
+        "probabilidades": {
+          "SEGURA": 0.7,
+          "MARGINAL": 79.5,
+          "PELIGROSA": 19.8
+        }
+      },
+      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
+    },
+    {
+      "provincia": "Alicante",
+      "timestamp": "2026-12-22T13:27:09.923334",
+      "coordenadas": {
+        "lat": 38.3452,
+        "lon": -0.481
+      },
+      "clima": {
+        "temperatura": 18.2,
+        "humedad": 40,
+        "viento": 24.1,
+        "descripcion": "algo de nubes",
+        "icono": "02d"
+      },
+      "indices": {
+        "fwi": 9.81,
+        "ffmc": 88.01,
+        "dmc": 7.31
+      },
+      "prediccion": {
+        "ventana": "MARGINAL",
+        "color": "#f59e0b",
+        "confianza": 48.1,
+        "probabilidades": {
+          "SEGURA": 44.3,
+          "MARGINAL": 48.1,
+          "PELIGROSA": 7.6
+        }
+      },
+      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
+    },
+    {
       "provincia": "Almería",
-      "timestamp": "2026-12-22T00:00:51.756399",
+      "timestamp": "2026-12-22T13:27:10.090048",
       "coordenadas": {
         "lat": 36.841,
         "lon": -2.4676
       },
       "clima": {
-        "temperatura": 13.5,
-        "humedad": 66,
-        "viento": 13.0,
-        "descripcion": "cielo claro",
-        "icono": "01n"
+        "temperatura": 18.0,
+        "humedad": 72,
+        "viento": 20.4,
+        "descripcion": "algo de nubes",
+        "icono": "02d"
       },
       "indices": {
-        "fwi": 3.69,
-        "ffmc": 85.05,
-        "dmc": 6.56
+        "fwi": 5.37,
+        "ffmc": 84.83,
+        "dmc": 6.61
       },
       "prediccion": {
         "ventana": "SEGURA",
         "color": "#10b981",
-        "confianza": 93.2,
+        "confianza": 94.5,
         "probabilidades": {
-          "SEGURA": 93.2,
-          "MARGINAL": 5.2,
-          "PELIGROSA": 1.6
+          "SEGURA": 94.5,
+          "MARGINAL": 4.0,
+          "PELIGROSA": 1.5
         }
       },
       "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
     },
     {
       "provincia": "Asturias",
-      "timestamp": "2026-12-22T00:00:51.876549",
+      "timestamp": "2026-12-22T13:27:10.253401",
       "coordenadas": {
         "lat": 43.3614,
         "lon": -5.8593
       },
       "clima": {
-        "temperatura": 10.1,
-        "humedad": 86,
-        "viento": 20.9,
+        "temperatura": 9.5,
+        "humedad": 76,
+        "viento": 9.6,
         "descripcion": "nubes",
-        "icono": "04n"
+        "icono": "04d"
       },
       "indices": {
-        "fwi": 3.99,
-        "ffmc": 82.72,
-        "dmc": 6.18
-      },
-      "prediccion": {
-        "ventana": "SEGURA",
-        "color": "#10b981",
-        "confianza": 68.5,
-        "probabilidades": {
-          "SEGURA": 68.5,
-          "MARGINAL": 28.0,
-          "PELIGROSA": 3.5
-        }
-      },
-      "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
-    },
-    {
-      "provincia": "Ávila",
-      "timestamp": "2026-12-22T00:00:51.999423",
-      "coordenadas": {
-        "lat": 40.657,
-        "lon": -4.6981
-      },
-      "clima": {
-        "temperatura": 6.1,
-        "humedad": 89,
-        "viento": 25.4,
-        "descripcion": "nubes",
-        "icono": "04n"
-      },
-      "indices": {
-        "fwi": 4.82,
-        "ffmc": 82.43,
-        "dmc": 6.09
-      },
-      "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 83.7,
-        "probabilidades": {
-          "SEGURA": 0.6,
-          "MARGINAL": 83.7,
-          "PELIGROSA": 15.7
-        }
-      },
-      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
-    },
-    {
-      "provincia": "Badajoz",
-      "timestamp": "2026-12-22T00:00:52.123193",
-      "coordenadas": {
-        "lat": 38.8794,
-        "lon": -6.9706
-      },
-      "clima": {
-        "temperatura": 11.4,
-        "humedad": 92,
-        "viento": 18.1,
-        "descripcion": "nubes",
-        "icono": "04n"
-      },
-      "indices": {
-        "fwi": 3.31,
-        "ffmc": 82.57,
-        "dmc": 6.11
-      },
-      "prediccion": {
-        "ventana": "SEGURA",
-        "color": "#10b981",
-        "confianza": 77.2,
-        "probabilidades": {
-          "SEGURA": 77.2,
-          "MARGINAL": 20.0,
-          "PELIGROSA": 2.8
-        }
-      },
-      "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
-    },
-    {
-      "provincia": "Barcelona",
-      "timestamp": "2026-12-22T00:00:52.253999",
-      "coordenadas": {
-        "lat": 41.3851,
-        "lon": 2.1734
-      },
-      "clima": {
-        "temperatura": 10.6,
-        "humedad": 69,
-        "viento": 12.9,
-        "descripcion": "cielo claro",
-        "icono": "01n"
-      },
-      "indices": {
-        "fwi": 3.34,
-        "ffmc": 84.53,
-        "dmc": 6.41
-      },
-      "prediccion": {
-        "ventana": "SEGURA",
-        "color": "#10b981",
-        "confianza": 79.3,
-        "probabilidades": {
-          "SEGURA": 79.3,
-          "MARGINAL": 18.3,
-          "PELIGROSA": 2.4
-        }
-      },
-      "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
-    },
-    {
-      "provincia": "Burgos",
-      "timestamp": "2026-12-22T00:00:52.363242",
-      "coordenadas": {
-        "lat": 42.3439,
-        "lon": -3.697
-      },
-      "clima": {
-        "temperatura": 6.2,
-        "humedad": 100,
-        "viento": 24.1,
-        "descripcion": "nubes",
-        "icono": "04n"
-      },
-      "indices": {
-        "fwi": 6.32,
-        "ffmc": 85.05,
-        "dmc": 6.0
-      },
-      "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 73.9,
-        "probabilidades": {
-          "SEGURA": 3.5,
-          "MARGINAL": 73.9,
-          "PELIGROSA": 22.5
-        }
-      },
-      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
-    },
-    {
-      "provincia": "Cáceres",
-      "timestamp": "2026-12-22T00:00:52.488936",
-      "coordenadas": {
-        "lat": 39.4753,
-        "lon": -6.3724
-      },
-      "clima": {
-        "temperatura": 9.9,
-        "humedad": 91,
-        "viento": 25.2,
-        "descripcion": "nubes",
-        "icono": "04n"
-      },
-      "indices": {
-        "fwi": 4.75,
-        "ffmc": 82.35,
-        "dmc": 6.11
-      },
-      "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 93.6,
-        "probabilidades": {
-          "SEGURA": 3.5,
-          "MARGINAL": 93.6,
-          "PELIGROSA": 2.9
-        }
-      },
-      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
-    },
-    {
-      "provincia": "Cádiz",
-      "timestamp": "2026-12-22T00:00:52.608278",
-      "coordenadas": {
-        "lat": 36.527,
-        "lon": -6.2885
-      },
-      "clima": {
-        "temperatura": 13.7,
-        "humedad": 65,
-        "viento": 7.4,
-        "descripcion": "algo de nubes",
-        "icono": "02n"
-      },
-      "indices": {
-        "fwi": 2.62,
-        "ffmc": 85.05,
-        "dmc": 6.59
-      },
-      "prediccion": {
-        "ventana": "SEGURA",
-        "color": "#10b981",
-        "confianza": 92.9,
-        "probabilidades": {
-          "SEGURA": 92.9,
-          "MARGINAL": 5.8,
-          "PELIGROSA": 1.4
-        }
-      },
-      "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
-    },
-    {
-      "provincia": "Cantabria",
-      "timestamp": "2026-12-22T00:00:52.724679",
-      "coordenadas": {
-        "lat": 43.1828,
-        "lon": -3.9878
-      },
-      "clima": {
-        "temperatura": 9.6,
-        "humedad": 92,
-        "viento": 17.1,
-        "descripcion": "nubes",
-        "icono": "04n"
-      },
-      "indices": {
-        "fwi": 3.14,
-        "ffmc": 82.65,
-        "dmc": 6.1
-      },
-      "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 90.4,
-        "probabilidades": {
-          "SEGURA": 6.2,
-          "MARGINAL": 90.4,
-          "PELIGROSA": 3.5
-        }
-      },
-      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
-    },
-    {
-      "provincia": "Castellón",
-      "timestamp": "2026-12-22T00:00:52.850596",
-      "coordenadas": {
-        "lat": 39.9864,
-        "lon": -0.0513
-      },
-      "clima": {
-        "temperatura": 13,
-        "humedad": 71,
-        "viento": 1.3,
-        "descripcion": "nubes",
-        "icono": "04n"
-      },
-      "indices": {
-        "fwi": 1.41,
-        "ffmc": 84.66,
-        "dmc": 6.46
-      },
-      "prediccion": {
-        "ventana": "SEGURA",
-        "color": "#10b981",
-        "confianza": 89.8,
-        "probabilidades": {
-          "SEGURA": 89.8,
-          "MARGINAL": 8.1,
-          "PELIGROSA": 2.1
-        }
-      },
-      "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
-    },
-    {
-      "provincia": "Ciudad Real",
-      "timestamp": "2026-12-22T00:00:52.960920",
-      "coordenadas": {
-        "lat": 38.9848,
-        "lon": -3.9273
-      },
-      "clima": {
-        "temperatura": 8.3,
-        "humedad": 91,
-        "viento": 16.1,
-        "descripcion": "nubes",
-        "icono": "04n"
-      },
-      "indices": {
-        "fwi": 2.96,
-        "ffmc": 82.7,
-        "dmc": 6.1
-      },
-      "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 91.9,
-        "probabilidades": {
-          "SEGURA": 1.7,
-          "MARGINAL": 91.9,
-          "PELIGROSA": 6.4
-        }
-      },
-      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
-    },
-    {
-      "provincia": "Córdoba",
-      "timestamp": "2026-12-22T00:00:53.072772",
-      "coordenadas": {
-        "lat": 37.8882,
-        "lon": -4.7794
-      },
-      "clima": {
-        "temperatura": 9.7,
-        "humedad": 93,
-        "viento": 9.3,
-        "descripcion": "nubes",
-        "icono": "04n"
-      },
-      "indices": {
-        "fwi": 1.95,
-        "ffmc": 83.08,
-        "dmc": 6.09
-      },
-      "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 91.3,
-        "probabilidades": {
-          "SEGURA": 5.5,
-          "MARGINAL": 91.3,
-          "PELIGROSA": 3.3
-        }
-      },
-      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
-    },
-    {
-      "provincia": "Cuenca",
-      "timestamp": "2026-12-22T00:00:53.186697",
-      "coordenadas": {
-        "lat": 40.0704,
-        "lon": -2.1374
-      },
-      "clima": {
-        "temperatura": 3.3,
-        "humedad": 99,
-        "viento": 14.6,
-        "descripcion": "nubes",
-        "icono": "04n"
-      },
-      "indices": {
-        "fwi": 3.53,
-        "ffmc": 84.49,
-        "dmc": 6.0
-      },
-      "prediccion": {
-        "ventana": "PELIGROSA",
-        "color": "#ef4444",
-        "confianza": 96.0,
-        "probabilidades": {
-          "SEGURA": 0.5,
-          "MARGINAL": 3.4,
-          "PELIGROSA": 96.0
-        }
-      },
-      "recomendacion": "Condiciones desfavorables. No realizar quemas prescritas."
-    },
-    {
-      "provincia": "Girona",
-      "timestamp": "2026-12-22T00:00:53.294618",
-      "coordenadas": {
-        "lat": 41.9794,
-        "lon": 2.8214
-      },
-      "clima": {
-        "temperatura": 8.8,
-        "humedad": 77,
-        "viento": 5.6,
-        "descripcion": "nubes",
-        "icono": "04n"
-      },
-      "indices": {
-        "fwi": 1.71,
-        "ffmc": 83.87,
-        "dmc": 6.26
+        "fwi": 2.38,
+        "ffmc": 83.85,
+        "dmc": 6.29
       },
       "prediccion": {
         "ventana": "MARGINAL",
         "color": "#f59e0b",
         "confianza": 93.4,
         "probabilidades": {
-          "SEGURA": 3.0,
+          "SEGURA": 3.8,
           "MARGINAL": 93.4,
-          "PELIGROSA": 3.6
+          "PELIGROSA": 2.8
         }
       },
       "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
     },
     {
-      "provincia": "Granada",
-      "timestamp": "2026-12-22T00:00:53.412987",
+      "provincia": "Ávila",
+      "timestamp": "2026-12-22T13:27:10.419300",
       "coordenadas": {
-        "lat": 37.1773,
-        "lon": -3.5986
+        "lat": 40.657,
+        "lon": -4.6981
       },
       "clima": {
-        "temperatura": 6.0,
-        "humedad": 89,
-        "viento": 1.8,
+        "temperatura": 6.4,
+        "humedad": 60,
+        "viento": 30.2,
         "descripcion": "nubes",
-        "icono": "04n"
+        "icono": "04d"
       },
       "indices": {
-        "fwi": 0.96,
-        "ffmc": 83.67,
-        "dmc": 6.09
+        "fwi": 8.45,
+        "ffmc": 85.04,
+        "dmc": 6.34
       },
       "prediccion": {
         "ventana": "MARGINAL",
         "color": "#f59e0b",
-        "confianza": 84.6,
+        "confianza": 82.0,
         "probabilidades": {
-          "SEGURA": 1.3,
-          "MARGINAL": 84.6,
-          "PELIGROSA": 14.1
+          "SEGURA": 1.5,
+          "MARGINAL": 82.0,
+          "PELIGROSA": 16.6
         }
       },
-      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
+      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
     },
     {
-      "provincia": "Guadalajara",
-      "timestamp": "2026-12-22T00:00:53.539499",
+      "provincia": "Badajoz",
+      "timestamp": "2026-12-22T13:27:10.582144",
       "coordenadas": {
-        "lat": 40.6319,
-        "lon": -3.1679
+        "lat": 38.8794,
+        "lon": -6.9706
       },
       "clima": {
-        "temperatura": 6.0,
-        "humedad": 93,
-        "viento": 7.2,
-        "descripcion": "nubes",
-        "icono": "04n"
+        "temperatura": 16.9,
+        "humedad": 59,
+        "viento": 29.6,
+        "descripcion": "cielo claro",
+        "icono": "01d"
       },
       "indices": {
-        "fwi": 1.69,
-        "ffmc": 83.31,
-        "dmc": 6.06
+        "fwi": 8.83,
+        "ffmc": 85.31,
+        "dmc": 6.84
       },
       "prediccion": {
         "ventana": "MARGINAL",
         "color": "#f59e0b",
-        "confianza": 88.2,
+        "confianza": 90.2,
         "probabilidades": {
-          "SEGURA": 0.8,
-          "MARGINAL": 88.2,
-          "PELIGROSA": 11.0
+          "SEGURA": 5.7,
+          "MARGINAL": 90.2,
+          "PELIGROSA": 4.1
         }
       },
-      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
+      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
     },
     {
-      "provincia": "Gipuzkoa",
-      "timestamp": "2026-12-22T00:00:53.654395",
+      "provincia": "Barcelona",
+      "timestamp": "2026-12-22T13:27:10.738909",
       "coordenadas": {
-        "lat": 43.2203,
-        "lon": -2.3242
+        "lat": 41.3851,
+        "lon": 2.1734
       },
       "clima": {
-        "temperatura": 8.2,
-        "humedad": 89,
-        "viento": 22.1,
-        "descripcion": "lluvia de gran intensidad",
-        "icono": "10n"
+        "temperatura": 14.3,
+        "humedad": 55,
+        "viento": 22.2,
+        "descripcion": "algo de nubes",
+        "icono": "02d"
       },
       "indices": {
-        "fwi": 4.11,
-        "ffmc": 82.51,
-        "dmc": 6.12
-      },
-      "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 89.8,
-        "probabilidades": {
-          "SEGURA": 2.1,
-          "MARGINAL": 89.8,
-          "PELIGROSA": 8.1
-        }
-      },
-      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
-    },
-    {
-      "provincia": "Huelva",
-      "timestamp": "2026-12-22T00:00:53.771611",
-      "coordenadas": {
-        "lat": 37.2614,
-        "lon": -6.9447
-      },
-      "clima": {
-        "temperatura": 11.0,
-        "humedad": 72,
-        "viento": 8.1,
-        "descripcion": "nubes",
-        "icono": "04n"
-      },
-      "indices": {
-        "fwi": 2.34,
-        "ffmc": 84.32,
-        "dmc": 6.39
+        "fwi": 6.41,
+        "ffmc": 85.48,
+        "dmc": 6.79
       },
       "prediccion": {
         "ventana": "SEGURA",
         "color": "#10b981",
-        "confianza": 80.2,
+        "confianza": 90.4,
         "probabilidades": {
-          "SEGURA": 80.2,
-          "MARGINAL": 17.6,
-          "PELIGROSA": 2.2
+          "SEGURA": 90.4,
+          "MARGINAL": 7.6,
+          "PELIGROSA": 2.0
         }
       },
       "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
     },
     {
-      "provincia": "Huesca",
-      "timestamp": "2026-12-22T00:00:53.890791",
+      "provincia": "Burgos",
+      "timestamp": "2026-12-22T13:27:10.908794",
       "coordenadas": {
-        "lat": 42.1401,
-        "lon": -0.408
+        "lat": 42.3439,
+        "lon": -3.697
       },
       "clima": {
-        "temperatura": 6.3,
-        "humedad": 93,
-        "viento": 11.1,
-        "descripcion": "nubes",
-        "icono": "04n"
+        "temperatura": 3.2,
+        "humedad": 100,
+        "viento": 25.9,
+        "descripcion": "llovizna ligera",
+        "icono": "09d"
       },
       "indices": {
-        "fwi": 2.23,
-        "ffmc": 83.07,
-        "dmc": 6.06
+        "fwi": 6.85,
+        "ffmc": 85.05,
+        "dmc": 6.0
       },
       "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 88.2,
+        "ventana": "PELIGROSA",
+        "color": "#ef4444",
+        "confianza": 95.9,
         "probabilidades": {
-          "SEGURA": 0.7,
-          "MARGINAL": 88.2,
-          "PELIGROSA": 11.1
+          "SEGURA": 0.5,
+          "MARGINAL": 3.6,
+          "PELIGROSA": 95.9
         }
       },
-      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
+      "recomendacion": "Condiciones desfavorables. No realizar quemas prescritas."
     },
     {
-      "provincia": "Jaén",
-      "timestamp": "2026-12-22T00:00:54.016516",
+      "provincia": "Cáceres",
+      "timestamp": "2026-12-22T13:27:11.076258",
       "coordenadas": {
-        "lat": 37.7796,
-        "lon": -3.7849
+        "lat": 39.4753,
+        "lon": -6.3724
       },
       "clima": {
-        "temperatura": 9.3,
-        "humedad": 91,
-        "viento": 8.1,
-        "descripcion": "nubes",
-        "icono": "04n"
+        "temperatura": 12.9,
+        "humedad": 60,
+        "viento": 22.8,
+        "descripcion": "muy nuboso",
+        "icono": "04d"
       },
       "indices": {
-        "fwi": 1.76,
-        "ffmc": 83.09,
-        "dmc": 6.11
-      },
-      "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 93.5,
-        "probabilidades": {
-          "SEGURA": 2.7,
-          "MARGINAL": 93.5,
-          "PELIGROSA": 3.8
-        }
-      },
-      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
-    },
-    {
-      "provincia": "León",
-      "timestamp": "2026-12-22T00:00:54.140245",
-      "coordenadas": {
-        "lat": 42.5987,
-        "lon": -5.5671
-      },
-      "clima": {
-        "temperatura": 6.0,
-        "humedad": 92,
-        "viento": 18.5,
-        "descripcion": "nubes dispersas",
-        "icono": "03n"
-      },
-      "indices": {
-        "fwi": 3.41,
-        "ffmc": 82.69,
-        "dmc": 6.06
-      },
-      "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 87.8,
-        "probabilidades": {
-          "SEGURA": 0.7,
-          "MARGINAL": 87.8,
-          "PELIGROSA": 11.5
-        }
-      },
-      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
-    },
-    {
-      "provincia": "Lleida",
-      "timestamp": "2026-12-22T00:00:54.262852",
-      "coordenadas": {
-        "lat": 41.6175,
-        "lon": 0.62
-      },
-      "clima": {
-        "temperatura": 7.7,
-        "humedad": 90,
-        "viento": 24.1,
-        "descripcion": "nubes dispersas",
-        "icono": "03n"
-      },
-      "indices": {
-        "fwi": 4.51,
-        "ffmc": 82.43,
-        "dmc": 6.1
-      },
-      "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 84.6,
-        "probabilidades": {
-          "SEGURA": 1.2,
-          "MARGINAL": 84.6,
-          "PELIGROSA": 14.1
-        }
-      },
-      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
-    },
-    {
-      "provincia": "Lugo",
-      "timestamp": "2026-12-22T00:00:54.398506",
-      "coordenadas": {
-        "lat": 43.0097,
-        "lon": -7.5567
-      },
-      "clima": {
-        "temperatura": 8.9,
-        "humedad": 90,
-        "viento": 12.9,
-        "descripcion": "nubes",
-        "icono": "04n"
-      },
-      "indices": {
-        "fwi": 2.45,
-        "ffmc": 82.83,
-        "dmc": 6.11
-      },
-      "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 93.6,
-        "probabilidades": {
-          "SEGURA": 2.2,
-          "MARGINAL": 93.6,
-          "PELIGROSA": 4.2
-        }
-      },
-      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
-    },
-    {
-      "provincia": "Madrid",
-      "timestamp": "2026-12-22T00:00:54.507425",
-      "coordenadas": {
-        "lat": 40.4168,
-        "lon": -3.7038
-      },
-      "clima": {
-        "temperatura": 6.5,
-        "humedad": 91,
-        "viento": 18.5,
-        "descripcion": "algo de nubes",
-        "icono": "02n"
-      },
-      "indices": {
-        "fwi": 3.39,
-        "ffmc": 82.64,
-        "dmc": 6.08
-      },
-      "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 88.9,
-        "probabilidades": {
-          "SEGURA": 1.1,
-          "MARGINAL": 88.9,
-          "PELIGROSA": 10.0
-        }
-      },
-      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
-    },
-    {
-      "provincia": "Málaga",
-      "timestamp": "2026-12-22T00:00:54.623067",
-      "coordenadas": {
-        "lat": 36.7213,
-        "lon": -4.4214
-      },
-      "clima": {
-        "temperatura": 13.7,
-        "humedad": 72,
-        "viento": 8.1,
-        "descripcion": "nubes",
-        "icono": "04n"
-      },
-      "indices": {
-        "fwi": 2.46,
-        "ffmc": 84.51,
-        "dmc": 6.47
+        "fwi": 6.17,
+        "ffmc": 85.05,
+        "dmc": 6.64
       },
       "prediccion": {
         "ventana": "SEGURA",
         "color": "#10b981",
-        "confianza": 93.3,
+        "confianza": 87.0,
         "probabilidades": {
-          "SEGURA": 93.3,
-          "MARGINAL": 5.0,
+          "SEGURA": 87.0,
+          "MARGINAL": 10.9,
+          "PELIGROSA": 2.1
+        }
+      },
+      "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
+    },
+    {
+      "provincia": "Cádiz",
+      "timestamp": "2026-12-22T13:27:11.244676",
+      "coordenadas": {
+        "lat": 36.527,
+        "lon": -6.2885
+      },
+      "clima": {
+        "temperatura": 17.1,
+        "humedad": 52,
+        "viento": 22.2,
+        "descripcion": "nubes",
+        "icono": "04d"
+      },
+      "indices": {
+        "fwi": 7.18,
+        "ffmc": 86.26,
+        "dmc": 7.0
+      },
+      "prediccion": {
+        "ventana": "SEGURA",
+        "color": "#10b981",
+        "confianza": 79.4,
+        "probabilidades": {
+          "SEGURA": 79.4,
+          "MARGINAL": 17.9,
+          "PELIGROSA": 2.7
+        }
+      },
+      "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
+    },
+    {
+      "provincia": "Cantabria",
+      "timestamp": "2026-12-22T13:27:11.411384",
+      "coordenadas": {
+        "lat": 43.1828,
+        "lon": -3.9878
+      },
+      "clima": {
+        "temperatura": 9.5,
+        "humedad": 78,
+        "viento": 19.3,
+        "descripcion": "lluvia ligera",
+        "icono": "10d"
+      },
+      "indices": {
+        "fwi": 4.07,
+        "ffmc": 83.48,
+        "dmc": 6.26
+      },
+      "prediccion": {
+        "ventana": "MARGINAL",
+        "color": "#f59e0b",
+        "confianza": 91.8,
+        "probabilidades": {
+          "SEGURA": 3.9,
+          "MARGINAL": 91.8,
+          "PELIGROSA": 4.3
+        }
+      },
+      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
+    },
+    {
+      "provincia": "Castellón",
+      "timestamp": "2026-12-22T13:27:11.573452",
+      "coordenadas": {
+        "lat": 39.9864,
+        "lon": -0.0513
+      },
+      "clima": {
+        "temperatura": 15.8,
+        "humedad": 41,
+        "viento": 32.1,
+        "descripcion": "algo de nubes",
+        "icono": "02d"
+      },
+      "indices": {
+        "fwi": 12.84,
+        "ffmc": 87.57,
+        "dmc": 7.13
+      },
+      "prediccion": {
+        "ventana": "MARGINAL",
+        "color": "#f59e0b",
+        "confianza": 85.7,
+        "probabilidades": {
+          "SEGURA": 3.1,
+          "MARGINAL": 85.7,
+          "PELIGROSA": 11.2
+        }
+      },
+      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
+    },
+    {
+      "provincia": "Ciudad Real",
+      "timestamp": "2026-12-22T13:27:11.738939",
+      "coordenadas": {
+        "lat": 38.9848,
+        "lon": -3.9273
+      },
+      "clima": {
+        "temperatura": 14.3,
+        "humedad": 60,
+        "viento": 13.0,
+        "descripcion": "nubes dispersas",
+        "icono": "03d"
+      },
+      "indices": {
+        "fwi": 3.72,
+        "ffmc": 85.05,
+        "dmc": 6.7
+      },
+      "prediccion": {
+        "ventana": "SEGURA",
+        "color": "#10b981",
+        "confianza": 93.7,
+        "probabilidades": {
+          "SEGURA": 93.7,
+          "MARGINAL": 4.5,
           "PELIGROSA": 1.7
         }
       },
       "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
     },
     {
-      "provincia": "Murcia",
-      "timestamp": "2026-12-22T00:00:54.733372",
+      "provincia": "Córdoba",
+      "timestamp": "2026-12-22T13:27:11.902764",
       "coordenadas": {
-        "lat": 37.9922,
-        "lon": -1.1307
+        "lat": 37.8882,
+        "lon": -4.7794
       },
       "clima": {
-        "temperatura": 10.6,
-        "humedad": 65,
-        "viento": 33.8,
+        "temperatura": 14.7,
+        "humedad": 82,
+        "viento": 13.0,
         "descripcion": "nubes dispersas",
-        "icono": "03n"
+        "icono": "03d"
       },
       "indices": {
-        "fwi": 9.84,
-        "ffmc": 84.91,
-        "dmc": 6.46
+        "fwi": 2.81,
+        "ffmc": 83.43,
+        "dmc": 6.32
+      },
+      "prediccion": {
+        "ventana": "SEGURA",
+        "color": "#10b981",
+        "confianza": 94.7,
+        "probabilidades": {
+          "SEGURA": 94.7,
+          "MARGINAL": 3.7,
+          "PELIGROSA": 1.6
+        }
+      },
+      "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
+    },
+    {
+      "provincia": "Cuenca",
+      "timestamp": "2026-12-22T13:27:12.063449",
+      "coordenadas": {
+        "lat": 40.0704,
+        "lon": -2.1374
+      },
+      "clima": {
+        "temperatura": 7.7,
+        "humedad": 67,
+        "viento": 32.9,
+        "descripcion": "nubes dispersas",
+        "icono": "03d"
+      },
+      "indices": {
+        "fwi": 8.84,
+        "ffmc": 84.4,
+        "dmc": 6.33
       },
       "prediccion": {
         "ventana": "MARGINAL",
         "color": "#f59e0b",
-        "confianza": 82.1,
+        "confianza": 81.4,
         "probabilidades": {
-          "SEGURA": 6.4,
-          "MARGINAL": 82.1,
-          "PELIGROSA": 11.5
+          "SEGURA": 1.2,
+          "MARGINAL": 81.4,
+          "PELIGROSA": 17.4
         }
       },
       "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
     },
     {
-      "provincia": "Navarra",
-      "timestamp": "2026-12-22T00:00:54.851177",
+      "provincia": "Girona",
+      "timestamp": "2026-12-22T13:27:12.223691",
       "coordenadas": {
-        "lat": 42.6954,
-        "lon": -1.6761
+        "lat": 41.9794,
+        "lon": 2.8214
       },
       "clima": {
-        "temperatura": 7.9,
-        "humedad": 81,
-        "viento": 18.5,
+        "temperatura": 11.7,
+        "humedad": 77,
+        "viento": 1.6,
         "descripcion": "muy nuboso",
-        "icono": "04n"
+        "icono": "04d"
       },
       "indices": {
-        "fwi": 3.69,
-        "ffmc": 83.16,
-        "dmc": 6.19
+        "fwi": 1.2,
+        "ffmc": 84.17,
+        "dmc": 6.33
+      },
+      "prediccion": {
+        "ventana": "SEGURA",
+        "color": "#10b981",
+        "confianza": 84.2,
+        "probabilidades": {
+          "SEGURA": 84.2,
+          "MARGINAL": 13.3,
+          "PELIGROSA": 2.5
+        }
+      },
+      "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
+    },
+    {
+      "provincia": "Granada",
+      "timestamp": "2026-12-22T13:27:12.387445",
+      "coordenadas": {
+        "lat": 37.1773,
+        "lon": -3.5986
+      },
+      "clima": {
+        "temperatura": 11.9,
+        "humedad": 86,
+        "viento": 13.0,
+        "descripcion": "muy nuboso",
+        "icono": "04d"
+      },
+      "indices": {
+        "fwi": 2.57,
+        "ffmc": 82.99,
+        "dmc": 6.21
+      },
+      "prediccion": {
+        "ventana": "SEGURA",
+        "color": "#10b981",
+        "confianza": 83.9,
+        "probabilidades": {
+          "SEGURA": 83.9,
+          "MARGINAL": 13.9,
+          "PELIGROSA": 2.2
+        }
+      },
+      "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
+    },
+    {
+      "provincia": "Guadalajara",
+      "timestamp": "2026-12-22T13:27:12.552235",
+      "coordenadas": {
+        "lat": 40.6319,
+        "lon": -3.1679
+      },
+      "clima": {
+        "temperatura": 8.8,
+        "humedad": 58,
+        "viento": 22.6,
+        "descripcion": "muy nuboso",
+        "icono": "04d"
+      },
+      "indices": {
+        "fwi": 6.04,
+        "ffmc": 85.05,
+        "dmc": 6.47
       },
       "prediccion": {
         "ventana": "MARGINAL",
         "color": "#f59e0b",
-        "confianza": 91.1,
+        "confianza": 81.4,
         "probabilidades": {
-          "SEGURA": 1.1,
-          "MARGINAL": 91.1,
-          "PELIGROSA": 7.8
+          "SEGURA": 9.6,
+          "MARGINAL": 81.4,
+          "PELIGROSA": 9.0
         }
       },
       "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
     },
     {
+      "provincia": "Gipuzkoa",
+      "timestamp": "2026-12-22T13:27:12.724167",
+      "coordenadas": {
+        "lat": 43.2203,
+        "lon": -2.3242
+      },
+      "clima": {
+        "temperatura": 6.9,
+        "humedad": 79,
+        "viento": 28.2,
+        "descripcion": "muy nuboso",
+        "icono": "04d"
+      },
+      "indices": {
+        "fwi": 6.07,
+        "ffmc": 83.13,
+        "dmc": 6.19
+      },
+      "prediccion": {
+        "ventana": "MARGINAL",
+        "color": "#f59e0b",
+        "confianza": 85.5,
+        "probabilidades": {
+          "SEGURA": 1.2,
+          "MARGINAL": 85.5,
+          "PELIGROSA": 13.3
+        }
+      },
+      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
+    },
+    {
+      "provincia": "Huelva",
+      "timestamp": "2026-12-22T13:27:12.885782",
+      "coordenadas": {
+        "lat": 37.2614,
+        "lon": -6.9447
+      },
+      "clima": {
+        "temperatura": 18.2,
+        "humedad": 57,
+        "viento": 14.5,
+        "descripcion": "nubes",
+        "icono": "04d"
+      },
+      "indices": {
+        "fwi": 4.56,
+        "ffmc": 85.72,
+        "dmc": 6.95
+      },
+      "prediccion": {
+        "ventana": "SEGURA",
+        "color": "#10b981",
+        "confianza": 93.4,
+        "probabilidades": {
+          "SEGURA": 93.4,
+          "MARGINAL": 5.1,
+          "PELIGROSA": 1.5
+        }
+      },
+      "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
+    },
+    {
+      "provincia": "Huesca",
+      "timestamp": "2026-12-22T13:27:13.047819",
+      "coordenadas": {
+        "lat": 42.1401,
+        "lon": -0.408
+      },
+      "clima": {
+        "temperatura": 8.3,
+        "humedad": 66,
+        "viento": 38.9,
+        "descripcion": "algo de nubes",
+        "icono": "02d"
+      },
+      "indices": {
+        "fwi": 11.59,
+        "ffmc": 84.55,
+        "dmc": 6.36
+      },
+      "prediccion": {
+        "ventana": "MARGINAL",
+        "color": "#f59e0b",
+        "confianza": 73.7,
+        "probabilidades": {
+          "SEGURA": 0.5,
+          "MARGINAL": 73.7,
+          "PELIGROSA": 25.8
+        }
+      },
+      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
+    },
+    {
+      "provincia": "Jaén",
+      "timestamp": "2026-12-22T13:27:13.207537",
+      "coordenadas": {
+        "lat": 37.7796,
+        "lon": -3.7849
+      },
+      "clima": {
+        "temperatura": 13.8,
+        "humedad": 86,
+        "viento": 30.6,
+        "descripcion": "muy nuboso",
+        "icono": "04d"
+      },
+      "indices": {
+        "fwi": 6.46,
+        "ffmc": 82.56,
+        "dmc": 6.24
+      },
+      "prediccion": {
+        "ventana": "MARGINAL",
+        "color": "#f59e0b",
+        "confianza": 92.1,
+        "probabilidades": {
+          "SEGURA": 5.8,
+          "MARGINAL": 92.1,
+          "PELIGROSA": 2.2
+        }
+      },
+      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
+    },
+    {
+      "provincia": "León",
+      "timestamp": "2026-12-22T13:27:13.366150",
+      "coordenadas": {
+        "lat": 42.5987,
+        "lon": -5.5671
+      },
+      "clima": {
+        "temperatura": 7.6,
+        "humedad": 79,
+        "viento": 18.5,
+        "descripcion": "muy nuboso",
+        "icono": "04d"
+      },
+      "indices": {
+        "fwi": 3.78,
+        "ffmc": 83.32,
+        "dmc": 6.21
+      },
+      "prediccion": {
+        "ventana": "MARGINAL",
+        "color": "#f59e0b",
+        "confianza": 93.3,
+        "probabilidades": {
+          "SEGURA": 1.2,
+          "MARGINAL": 93.3,
+          "PELIGROSA": 5.5
+        }
+      },
+      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
+    },
+    {
+      "provincia": "Lleida",
+      "timestamp": "2026-12-22T13:27:13.527586",
+      "coordenadas": {
+        "lat": 41.6175,
+        "lon": 0.62
+      },
+      "clima": {
+        "temperatura": 12.2,
+        "humedad": 64,
+        "viento": 31.5,
+        "descripcion": "algo de nubes",
+        "icono": "02d"
+      },
+      "indices": {
+        "fwi": 9.12,
+        "ffmc": 85.05,
+        "dmc": 6.54
+      },
+      "prediccion": {
+        "ventana": "MARGINAL",
+        "color": "#f59e0b",
+        "confianza": 88.0,
+        "probabilidades": {
+          "SEGURA": 5.9,
+          "MARGINAL": 88.0,
+          "PELIGROSA": 6.1
+        }
+      },
+      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
+    },
+    {
+      "provincia": "Lugo",
+      "timestamp": "2026-12-22T13:27:13.691058",
+      "coordenadas": {
+        "lat": 43.0097,
+        "lon": -7.5567
+      },
+      "clima": {
+        "temperatura": 8.9,
+        "humedad": 83,
+        "viento": 9.6,
+        "descripcion": "nubes",
+        "icono": "04d"
+      },
+      "indices": {
+        "fwi": 2.11,
+        "ffmc": 83.29,
+        "dmc": 6.19
+      },
+      "prediccion": {
+        "ventana": "MARGINAL",
+        "color": "#f59e0b",
+        "confianza": 94.3,
+        "probabilidades": {
+          "SEGURA": 2.3,
+          "MARGINAL": 94.3,
+          "PELIGROSA": 3.4
+        }
+      },
+      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
+    },
+    {
+      "provincia": "Madrid",
+      "timestamp": "2026-12-22T13:27:13.850696",
+      "coordenadas": {
+        "lat": 40.4168,
+        "lon": -3.7038
+      },
+      "clima": {
+        "temperatura": 11.0,
+        "humedad": 55,
+        "viento": 29.6,
+        "descripcion": "algo de nubes",
+        "icono": "02d"
+      },
+      "indices": {
+        "fwi": 8.44,
+        "ffmc": 85.08,
+        "dmc": 6.62
+      },
+      "prediccion": {
+        "ventana": "MARGINAL",
+        "color": "#f59e0b",
+        "confianza": 84.1,
+        "probabilidades": {
+          "SEGURA": 9.5,
+          "MARGINAL": 84.1,
+          "PELIGROSA": 6.4
+        }
+      },
+      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
+    },
+    {
+      "provincia": "Málaga",
+      "timestamp": "2026-12-22T13:27:14.010398",
+      "coordenadas": {
+        "lat": 36.7213,
+        "lon": -4.4214
+      },
+      "clima": {
+        "temperatura": 18.8,
+        "humedad": 59,
+        "viento": 40.8,
+        "descripcion": "nubes dispersas",
+        "icono": "03d"
+      },
+      "indices": {
+        "fwi": 14.46,
+        "ffmc": 85.58,
+        "dmc": 6.93
+      },
+      "prediccion": {
+        "ventana": "PELIGROSA",
+        "color": "#ef4444",
+        "confianza": 92.2,
+        "probabilidades": {
+          "SEGURA": 0.5,
+          "MARGINAL": 7.3,
+          "PELIGROSA": 92.2
+        }
+      },
+      "recomendacion": "No realizar quemas. Razones: viento muy fuerte. Riesgo de descontrol."
+    },
+    {
+      "provincia": "Murcia",
+      "timestamp": "2026-12-22T13:27:14.174758",
+      "coordenadas": {
+        "lat": 37.9922,
+        "lon": -1.1307
+      },
+      "clima": {
+        "temperatura": 17.2,
+        "humedad": 48,
+        "viento": 38.6,
+        "descripcion": "cielo claro",
+        "icono": "01d"
+      },
+      "indices": {
+        "fwi": 15.39,
+        "ffmc": 86.9,
+        "dmc": 7.08
+      },
+      "prediccion": {
+        "ventana": "MARGINAL",
+        "color": "#f59e0b",
+        "confianza": 83.3,
+        "probabilidades": {
+          "SEGURA": 1.9,
+          "MARGINAL": 83.3,
+          "PELIGROSA": 14.9
+        }
+      },
+      "recomendacion": "Precaución: viento fuerte, FWI alto. Solo personal experimentado con vigilancia constante."
+    },
+    {
+      "provincia": "Navarra",
+      "timestamp": "2026-12-22T13:27:14.342338",
+      "coordenadas": {
+        "lat": 42.6954,
+        "lon": -1.6761
+      },
+      "clima": {
+        "temperatura": 6.0,
+        "humedad": 76,
+        "viento": 25.9,
+        "descripcion": "muy nuboso",
+        "icono": "04d"
+      },
+      "indices": {
+        "fwi": 5.64,
+        "ffmc": 83.41,
+        "dmc": 6.19
+      },
+      "prediccion": {
+        "ventana": "MARGINAL",
+        "color": "#f59e0b",
+        "confianza": 84.2,
+        "probabilidades": {
+          "SEGURA": 1.1,
+          "MARGINAL": 84.2,
+          "PELIGROSA": 14.7
+        }
+      },
+      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
+    },
+    {
       "provincia": "Ourense",
-      "timestamp": "2026-12-22T00:00:54.966818",
+      "timestamp": "2026-12-22T13:27:14.506632",
       "coordenadas": {
         "lat": 42.3367,
         "lon": -7.864
       },
       "clima": {
-        "temperatura": 12.0,
-        "humedad": 93,
-        "viento": 7.4,
+        "temperatura": 11,
+        "humedad": 82,
+        "viento": 13.2,
         "descripcion": "nubes",
-        "icono": "04n"
+        "icono": "04d"
       },
       "indices": {
-        "fwi": 1.7,
-        "ffmc": 83.15,
-        "dmc": 6.1
+        "fwi": 2.75,
+        "ffmc": 83.29,
+        "dmc": 6.25
+      },
+      "prediccion": {
+        "ventana": "SEGURA",
+        "color": "#10b981",
+        "confianza": 79.9,
+        "probabilidades": {
+          "SEGURA": 79.9,
+          "MARGINAL": 17.4,
+          "PELIGROSA": 2.7
+        }
+      },
+      "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
+    },
+    {
+      "provincia": "Palencia",
+      "timestamp": "2026-12-22T13:27:14.671294",
+      "coordenadas": {
+        "lat": 42.0096,
+        "lon": -4.5288
+      },
+      "clima": {
+        "temperatura": 9.4,
+        "humedad": 63,
+        "viento": 9.6,
+        "descripcion": "nubes",
+        "icono": "04d"
+      },
+      "indices": {
+        "fwi": 2.96,
+        "ffmc": 85.02,
+        "dmc": 6.44
+      },
+      "prediccion": {
+        "ventana": "MARGINAL",
+        "color": "#f59e0b",
+        "confianza": 88.0,
+        "probabilidades": {
+          "SEGURA": 5.8,
+          "MARGINAL": 88.0,
+          "PELIGROSA": 6.2
+        }
+      },
+      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
+    },
+    {
+      "provincia": "Las Palmas",
+      "timestamp": "2026-12-22T13:27:14.840566",
+      "coordenadas": {
+        "lat": 28.1236,
+        "lon": -15.4366
+      },
+      "clima": {
+        "temperatura": 20.2,
+        "humedad": 68,
+        "viento": 23.7,
+        "descripcion": "lluvia ligera",
+        "icono": "10d"
+      },
+      "indices": {
+        "fwi": 6.54,
+        "ffmc": 85.05,
+        "dmc": 6.77
       },
       "prediccion": {
         "ventana": "SEGURA",
@@ -992,100 +1054,38 @@
         "confianza": 83.1,
         "probabilidades": {
           "SEGURA": 83.1,
-          "MARGINAL": 14.6,
+          "MARGINAL": 14.7,
           "PELIGROSA": 2.2
         }
       },
       "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
     },
     {
-      "provincia": "Palencia",
-      "timestamp": "2026-12-22T00:00:55.080020",
-      "coordenadas": {
-        "lat": 42.0096,
-        "lon": -4.5288
-      },
-      "clima": {
-        "temperatura": 8.8,
-        "humedad": 88,
-        "viento": 17.7,
-        "descripcion": "muy nuboso",
-        "icono": "04n"
-      },
-      "indices": {
-        "fwi": 3.28,
-        "ffmc": 82.69,
-        "dmc": 6.14
-      },
-      "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 94.3,
-        "probabilidades": {
-          "SEGURA": 1.8,
-          "MARGINAL": 94.3,
-          "PELIGROSA": 4.0
-        }
-      },
-      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
-    },
-    {
-      "provincia": "Las Palmas",
-      "timestamp": "2026-12-22T00:00:55.242620",
-      "coordenadas": {
-        "lat": 28.1236,
-        "lon": -15.4366
-      },
-      "clima": {
-        "temperatura": 18.5,
-        "humedad": 73,
-        "viento": 26.9,
-        "descripcion": "lluvia ligera",
-        "icono": "10n"
-      },
-      "indices": {
-        "fwi": 7.26,
-        "ffmc": 84.74,
-        "dmc": 6.6
-      },
-      "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 90.5,
-        "probabilidades": {
-          "SEGURA": 5.8,
-          "MARGINAL": 90.5,
-          "PELIGROSA": 3.8
-        }
-      },
-      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
-    },
-    {
       "provincia": "Pontevedra",
-      "timestamp": "2026-12-22T00:00:55.375481",
+      "timestamp": "2026-12-22T13:27:14.999925",
       "coordenadas": {
         "lat": 42.4321,
         "lon": -8.6444
       },
       "clima": {
-        "temperatura": 14.5,
-        "humedad": 93,
-        "viento": 13.1,
+        "temperatura": 13.5,
+        "humedad": 73,
+        "viento": 13.0,
         "descripcion": "nubes",
-        "icono": "04n"
+        "icono": "04d"
       },
       "indices": {
-        "fwi": 2.49,
-        "ffmc": 82.77,
-        "dmc": 6.12
+        "fwi": 3.29,
+        "ffmc": 84.34,
+        "dmc": 6.45
       },
       "prediccion": {
         "ventana": "SEGURA",
         "color": "#10b981",
-        "confianza": 92.7,
+        "confianza": 91.5,
         "probabilidades": {
-          "SEGURA": 92.7,
-          "MARGINAL": 5.3,
+          "SEGURA": 91.5,
+          "MARGINAL": 6.5,
           "PELIGROSA": 2.0
         }
       },
@@ -1093,406 +1093,406 @@
     },
     {
       "provincia": "La Rioja",
-      "timestamp": "2026-12-22T00:00:55.499714",
+      "timestamp": "2026-12-22T13:27:15.160808",
       "coordenadas": {
         "lat": 42.2871,
         "lon": -2.5396
       },
       "clima": {
         "temperatura": 2.9,
-        "humedad": 88,
-        "viento": 18.2,
-        "descripcion": "nubes",
-        "icono": "04n"
+        "humedad": 79,
+        "viento": 20.4,
+        "descripcion": "muy nuboso",
+        "icono": "04d"
       },
       "indices": {
-        "fwi": 3.34,
-        "ffmc": 82.73,
-        "dmc": 6.05
+        "fwi": 4.05,
+        "ffmc": 83.15,
+        "dmc": 6.09
       },
       "prediccion": {
         "ventana": "PELIGROSA",
         "color": "#ef4444",
-        "confianza": 98.6,
+        "confianza": 97.9,
         "probabilidades": {
-          "SEGURA": 0.0,
-          "MARGINAL": 1.4,
-          "PELIGROSA": 98.6
+          "SEGURA": 0.6,
+          "MARGINAL": 1.5,
+          "PELIGROSA": 97.9
         }
       },
       "recomendacion": "Condiciones desfavorables. No realizar quemas prescritas."
     },
     {
       "provincia": "Salamanca",
-      "timestamp": "2026-12-22T00:00:55.621657",
+      "timestamp": "2026-12-22T13:27:15.328795",
       "coordenadas": {
         "lat": 40.9701,
         "lon": -5.6635
       },
       "clima": {
-        "temperatura": 7.3,
-        "humedad": 62,
-        "viento": 29.0,
-        "descripcion": "nubes",
-        "icono": "04n"
+        "temperatura": 7.5,
+        "humedad": 18,
+        "viento": 40.2,
+        "descripcion": "algo de nubes",
+        "icono": "02d"
       },
       "indices": {
-        "fwi": 7.92,
-        "ffmc": 84.92,
-        "dmc": 6.36
+        "fwi": 19.7,
+        "ffmc": 88.86,
+        "dmc": 6.8
       },
       "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 83.2,
+        "ventana": "PELIGROSA",
+        "color": "#ef4444",
+        "confianza": 86.8,
         "probabilidades": {
-          "SEGURA": 1.1,
-          "MARGINAL": 83.2,
-          "PELIGROSA": 15.7
+          "SEGURA": 0.0,
+          "MARGINAL": 13.1,
+          "PELIGROSA": 86.8
         }
       },
-      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
+      "recomendacion": "No realizar quemas. Razones: humedad muy baja, viento muy fuerte. Riesgo de descontrol."
     },
     {
       "provincia": "Segovia",
-      "timestamp": "2026-12-22T00:00:55.737056",
+      "timestamp": "2026-12-22T13:27:15.487577",
       "coordenadas": {
         "lat": 40.9429,
         "lon": -4.1088
       },
       "clima": {
-        "temperatura": 6.2,
-        "humedad": 89,
-        "viento": 20.8,
+        "temperatura": 7.7,
+        "humedad": 63,
+        "viento": 28.3,
         "descripcion": "nubes",
-        "icono": "04n"
+        "icono": "04d"
       },
       "indices": {
-        "fwi": 3.84,
-        "ffmc": 82.57,
-        "dmc": 6.09
+        "fwi": 7.62,
+        "ffmc": 84.85,
+        "dmc": 6.37
       },
       "prediccion": {
         "ventana": "MARGINAL",
         "color": "#f59e0b",
-        "confianza": 87.9,
+        "confianza": 82.8,
         "probabilidades": {
-          "SEGURA": 1.5,
-          "MARGINAL": 87.9,
-          "PELIGROSA": 10.5
+          "SEGURA": 1.8,
+          "MARGINAL": 82.8,
+          "PELIGROSA": 15.4
         }
       },
-      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
+      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
     },
     {
       "provincia": "Sevilla",
-      "timestamp": "2026-12-22T00:00:55.868083",
+      "timestamp": "2026-12-22T13:27:15.646662",
       "coordenadas": {
         "lat": 37.3891,
         "lon": -5.9845
       },
       "clima": {
-        "temperatura": 11.7,
-        "humedad": 89,
-        "viento": 9.3,
-        "descripcion": "cielo claro",
-        "icono": "01n"
+        "temperatura": 18.2,
+        "humedad": 71,
+        "viento": 25.9,
+        "descripcion": "algo de nubes",
+        "icono": "02d"
       },
       "indices": {
-        "fwi": 1.94,
-        "ffmc": 83.0,
-        "dmc": 6.16
+        "fwi": 7.17,
+        "ffmc": 85.0,
+        "dmc": 6.64
       },
       "prediccion": {
-        "ventana": "SEGURA",
-        "color": "#10b981",
-        "confianza": 83.4,
+        "ventana": "MARGINAL",
+        "color": "#f59e0b",
+        "confianza": 90.1,
         "probabilidades": {
-          "SEGURA": 83.4,
-          "MARGINAL": 14.0,
-          "PELIGROSA": 2.6
+          "SEGURA": 6.8,
+          "MARGINAL": 90.1,
+          "PELIGROSA": 3.1
         }
       },
-      "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
+      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
     },
     {
       "provincia": "Soria",
-      "timestamp": "2026-12-22T00:00:55.987493",
+      "timestamp": "2026-12-22T13:27:15.810452",
       "coordenadas": {
         "lat": 41.7665,
         "lon": -2.479
       },
       "clima": {
-        "temperatura": 5.0,
-        "humedad": 92,
-        "viento": 8.1,
+        "temperatura": 6.2,
+        "humedad": 63,
+        "viento": 15.4,
         "descripcion": "nubes",
-        "icono": "04n"
+        "icono": "04d"
       },
       "indices": {
-        "fwi": 1.78,
-        "ffmc": 83.21,
-        "dmc": 6.06
+        "fwi": 3.92,
+        "ffmc": 84.74,
+        "dmc": 6.31
       },
       "prediccion": {
-        "ventana": "PELIGROSA",
-        "color": "#ef4444",
-        "confianza": 95.8,
+        "ventana": "MARGINAL",
+        "color": "#f59e0b",
+        "confianza": 85.1,
         "probabilidades": {
-          "SEGURA": 0.2,
-          "MARGINAL": 4.0,
-          "PELIGROSA": 95.8
+          "SEGURA": 1.9,
+          "MARGINAL": 85.1,
+          "PELIGROSA": 13.0
         }
       },
-      "recomendacion": "Condiciones desfavorables. No realizar quemas prescritas."
+      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
     },
     {
       "provincia": "Tarragona",
-      "timestamp": "2026-12-22T00:00:56.128866",
+      "timestamp": "2026-12-22T13:27:15.981799",
       "coordenadas": {
         "lat": 41.1189,
         "lon": 1.2445
       },
       "clima": {
-        "temperatura": 11.4,
-        "humedad": 67,
-        "viento": 18.5,
-        "descripcion": "lluvia ligera",
-        "icono": "10n"
+        "temperatura": 14.5,
+        "humedad": 51,
+        "viento": 20.4,
+        "descripcion": "cielo claro",
+        "icono": "01d"
       },
       "indices": {
-        "fwi": 4.76,
-        "ffmc": 84.79,
-        "dmc": 6.47
+        "fwi": 6.31,
+        "ffmc": 86.0,
+        "dmc": 6.87
       },
       "prediccion": {
         "ventana": "SEGURA",
         "color": "#10b981",
-        "confianza": 78.6,
+        "confianza": 91.0,
         "probabilidades": {
-          "SEGURA": 78.6,
-          "MARGINAL": 18.7,
-          "PELIGROSA": 2.7
+          "SEGURA": 91.0,
+          "MARGINAL": 6.6,
+          "PELIGROSA": 2.3
         }
       },
       "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
     },
     {
       "provincia": "Teruel",
-      "timestamp": "2026-12-22T00:00:56.250572",
+      "timestamp": "2026-12-22T13:27:16.143249",
       "coordenadas": {
         "lat": 40.3456,
         "lon": -1.1065
       },
       "clima": {
-        "temperatura": 4.6,
-        "humedad": 81,
-        "viento": 9.3,
-        "descripcion": "muy nuboso",
-        "icono": "04n"
+        "temperatura": 6.6,
+        "humedad": 61,
+        "viento": 61.1,
+        "descripcion": "algo de nubes",
+        "icono": "02d"
       },
       "indices": {
-        "fwi": 2.05,
-        "ffmc": 83.37,
-        "dmc": 6.12
+        "fwi": 27.56,
+        "ffmc": 84.94,
+        "dmc": 6.34
       },
       "prediccion": {
         "ventana": "PELIGROSA",
         "color": "#ef4444",
-        "confianza": 96.6,
+        "confianza": 90.2,
         "probabilidades": {
-          "SEGURA": 0.6,
-          "MARGINAL": 2.9,
-          "PELIGROSA": 96.6
+          "SEGURA": 0.1,
+          "MARGINAL": 9.8,
+          "PELIGROSA": 90.2
         }
       },
-      "recomendacion": "Condiciones desfavorables. No realizar quemas prescritas."
+      "recomendacion": "No realizar quemas. Razones: viento muy fuerte. Riesgo de descontrol."
     },
     {
       "provincia": "Toledo",
-      "timestamp": "2026-12-22T00:00:56.370734",
+      "timestamp": "2026-12-22T13:27:16.307648",
       "coordenadas": {
         "lat": 39.8628,
         "lon": -4.0273
       },
       "clima": {
-        "temperatura": 9.6,
-        "humedad": 83,
-        "viento": 21.5,
-        "descripcion": "nubes",
-        "icono": "04n"
+        "temperatura": 13.4,
+        "humedad": 49,
+        "viento": 27.6,
+        "descripcion": "muy nuboso",
+        "icono": "04d"
       },
       "indices": {
-        "fwi": 4.24,
-        "ffmc": 82.95,
-        "dmc": 6.21
+        "fwi": 8.87,
+        "ffmc": 86.14,
+        "dmc": 6.84
       },
       "prediccion": {
         "ventana": "MARGINAL",
         "color": "#f59e0b",
-        "confianza": 93.8,
+        "confianza": 88.2,
         "probabilidades": {
-          "SEGURA": 3.4,
-          "MARGINAL": 93.8,
-          "PELIGROSA": 2.8
+          "SEGURA": 7.0,
+          "MARGINAL": 88.2,
+          "PELIGROSA": 4.8
         }
       },
-      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
+      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
     },
     {
       "provincia": "Valencia",
-      "timestamp": "2026-12-22T00:00:56.489306",
+      "timestamp": "2026-12-22T13:27:16.468745",
       "coordenadas": {
         "lat": 39.4699,
         "lon": -0.3763
       },
       "clima": {
-        "temperatura": 11.8,
-        "humedad": 65,
-        "viento": 16.7,
-        "descripcion": "cielo claro",
-        "icono": "01n"
+        "temperatura": 16.1,
+        "humedad": 35,
+        "viento": 31.5,
+        "descripcion": "algo de nubes",
+        "icono": "02d"
       },
       "indices": {
-        "fwi": 4.5,
-        "ffmc": 85.05,
-        "dmc": 6.51
+        "fwi": 13.82,
+        "ffmc": 88.4,
+        "dmc": 7.27
       },
       "prediccion": {
-        "ventana": "SEGURA",
-        "color": "#10b981",
-        "confianza": 85.3,
+        "ventana": "MARGINAL",
+        "color": "#f59e0b",
+        "confianza": 84.0,
         "probabilidades": {
-          "SEGURA": 85.3,
-          "MARGINAL": 12.7,
-          "PELIGROSA": 2.0
+          "SEGURA": 2.4,
+          "MARGINAL": 84.0,
+          "PELIGROSA": 13.6
         }
       },
-      "recomendacion": "Condiciones favorables para quemas prescritas. Proceder con protocolos estándar."
+      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
     },
     {
       "provincia": "Valladolid",
-      "timestamp": "2026-12-22T00:00:56.604126",
+      "timestamp": "2026-12-22T13:27:16.642575",
       "coordenadas": {
         "lat": 41.6528,
         "lon": -4.7245
       },
       "clima": {
-        "temperatura": 8.4,
-        "humedad": 90,
-        "viento": 33.3,
-        "descripcion": "nubes",
-        "icono": "04n"
+        "temperatura": 10.2,
+        "humedad": 65,
+        "viento": 27.8,
+        "descripcion": "nubes dispersas",
+        "icono": "03d"
       },
       "indices": {
-        "fwi": 6.92,
-        "ffmc": 82.16,
-        "dmc": 6.11
+        "fwi": 7.52,
+        "ffmc": 84.87,
+        "dmc": 6.45
       },
       "prediccion": {
         "ventana": "MARGINAL",
         "color": "#f59e0b",
-        "confianza": 85.2,
+        "confianza": 82.8,
         "probabilidades": {
-          "SEGURA": 0.7,
-          "MARGINAL": 85.2,
-          "PELIGROSA": 14.1
+          "SEGURA": 9.7,
+          "MARGINAL": 82.8,
+          "PELIGROSA": 7.5
         }
       },
       "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
     },
     {
       "provincia": "Vizcaya",
-      "timestamp": "2026-12-22T00:00:56.722736",
+      "timestamp": "2026-12-22T13:27:16.810082",
       "coordenadas": {
         "lat": 43.263,
         "lon": -2.935
       },
       "clima": {
-        "temperatura": 11.2,
-        "humedad": 87,
-        "viento": 59.5,
-        "descripcion": "nubes",
-        "icono": "04n"
+        "temperatura": 9.8,
+        "humedad": 83,
+        "viento": 49.9,
+        "descripcion": "lluvia moderada",
+        "icono": "10d"
       },
       "indices": {
-        "fwi": 19.81,
-        "ffmc": 81.93,
-        "dmc": 6.18
+        "fwi": 14.5,
+        "ffmc": 82.51,
+        "dmc": 6.21
       },
       "prediccion": {
         "ventana": "PELIGROSA",
         "color": "#ef4444",
-        "confianza": 97.7,
+        "confianza": 96.6,
         "probabilidades": {
-          "SEGURA": 0.5,
-          "MARGINAL": 1.8,
-          "PELIGROSA": 97.7
+          "SEGURA": 0.2,
+          "MARGINAL": 3.2,
+          "PELIGROSA": 96.6
         }
       },
       "recomendacion": "No realizar quemas. Razones: viento muy fuerte. Riesgo de descontrol."
     },
     {
       "provincia": "Zamora",
-      "timestamp": "2026-12-22T00:00:56.836861",
+      "timestamp": "2026-12-22T13:27:16.971651",
       "coordenadas": {
         "lat": 41.5035,
         "lon": -5.7447
       },
       "clima": {
-        "temperatura": 8.9,
-        "humedad": 87,
-        "viento": 27.7,
+        "temperatura": 9.2,
+        "humedad": 53,
+        "viento": 15.6,
         "descripcion": "nubes",
-        "icono": "04n"
+        "icono": "04d"
       },
       "indices": {
-        "fwi": 5.48,
-        "ffmc": 82.45,
-        "dmc": 6.15
+        "fwi": 4.28,
+        "ffmc": 85.11,
+        "dmc": 6.55
       },
       "prediccion": {
         "ventana": "MARGINAL",
         "color": "#f59e0b",
-        "confianza": 90.5,
+        "confianza": 86.9,
         "probabilidades": {
-          "SEGURA": 0.9,
-          "MARGINAL": 90.5,
-          "PELIGROSA": 8.6
+          "SEGURA": 5.3,
+          "MARGINAL": 86.9,
+          "PELIGROSA": 7.8
         }
       },
-      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
+      "recomendacion": "Condiciones aceptables. Tomar precauciones estándar."
     },
     {
       "provincia": "Zaragoza",
-      "timestamp": "2026-12-22T00:00:56.942582",
+      "timestamp": "2026-12-22T13:27:17.134080",
       "coordenadas": {
         "lat": 41.6488,
         "lon": -0.8891
       },
       "clima": {
-        "temperatura": 11.1,
-        "humedad": 64,
-        "viento": 35.2,
-        "descripcion": "muy nuboso",
-        "icono": "04n"
+        "temperatura": 10.6,
+        "humedad": 54,
+        "viento": 46.3,
+        "descripcion": "algo de nubes",
+        "icono": "02d"
       },
       "indices": {
-        "fwi": 10.61,
-        "ffmc": 85.05,
-        "dmc": 6.5
+        "fwi": 16.72,
+        "ffmc": 85.16,
+        "dmc": 6.61
       },
       "prediccion": {
-        "ventana": "MARGINAL",
-        "color": "#f59e0b",
-        "confianza": 81.7,
+        "ventana": "PELIGROSA",
+        "color": "#ef4444",
+        "confianza": 94.4,
         "probabilidades": {
-          "SEGURA": 4.1,
-          "MARGINAL": 81.7,
-          "PELIGROSA": 14.2
+          "SEGURA": 0.6,
+          "MARGINAL": 5.0,
+          "PELIGROSA": 94.4
         }
       },
-      "recomendacion": "Precaución: viento fuerte. Solo personal experimentado con vigilancia constante."
+      "recomendacion": "No realizar quemas. Razones: viento muy fuerte. Riesgo de descontrol."
     }
   ]
 }
